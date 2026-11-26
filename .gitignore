@@ -1,0 +1,3 @@
+# keep the grader's output folder out of the repo
+/output/
+node_modules/
